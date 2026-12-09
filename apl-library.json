@@ -1,20 +1,20 @@
 {
-  "name": "monocle_apptrace",
-  "package": "monocle_apptrace",
-  "version": "1.0.0",
-  "title": "مكتبة monocle_apptrace — مكتبة monocle_apptrace للغة APL للغة APL",
-  "description": "مكتبة monocle_apptrace للغة APL. كلمات عربية للغة APL تلف حزمة monocle_apptrace.",
-  "entry": "monocle_apptrace_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "monocle_apptrace"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "monocle_apptrace"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-monocle_apptrace"
+ "name": "monocle_apptrace",
+ "package": "monocle_apptrace",
+ "version": "1.0.0",
+ "title": "مكتبة monocle_apptrace للغة APL",
+ "description": "مكتبة monocle_apptrace للغة APL. كلمات عربية للغة APL تلف حزمة monocle_apptrace.",
+ "entry": "monocle_apptrace_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "monocle_apptrace"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "monocle_apptrace"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-monocle_apptrace"
 }
