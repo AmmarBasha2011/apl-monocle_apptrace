@@ -3,7 +3,7 @@
  "package": "monocle_apptrace",
  "version": "1.0.0",
  "title": "مكتبة monocle_apptrace للغة APL",
- "description": "مكتبة monocle_apptrace للغة APL. كلمات عربية للغة APL تلف حزمة monocle_apptrace.",
+ "description": "تتبّع تطبيقات الذكاء الاصطناعي التوليدي بأسماء عربية: إعدادات المصادقة ومفاتيحها.",
  "entry": "monocle_apptrace_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
