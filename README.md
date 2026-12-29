@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة monocle_apptrace للغة APL
 
 مكتبة monocle_apptrace للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `monocle_apptrace`.
